@@ -52,6 +52,11 @@ class Mage extends personnage{
         System.out.println(nom+ " lance une boulle de feux");
         mana= mana- 20;
     }
+    @Override
+    public void sePresenter() {
+        super.sePresenter();
+        System.out.println("J'ai "+ mana + " points de mana");
+    }
 }
 
 public class Exercice5 {
